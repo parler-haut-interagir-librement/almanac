@@ -1,8 +1,17 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/almanac` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.0-alpha - 2026-12-08
+
+### Added
+
+- The comparison of the sunrises and sunsets with `date_sun_info()` asks PHP for the day in the place's own time zone:
+  run in Toronto, it compared Sydney's January 1 with December 31.
 
 ## 0.1.0-alpha - 2026-11-12
 
